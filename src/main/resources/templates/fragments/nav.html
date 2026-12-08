@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<nav th:fragment="navbar" class="bg-gray-900 text-white">
+
+    <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+
+        <a th:href="@{ / }" class="text-xl font-bold">
+            Librería PUCE
+        </a>
+
+        <div class="flex gap-6">
+
+            <a th:href="@{/}" class="hover:text-blue-300">
+                Inicio
+            </a>
+
+            <a th:href="@{/libros}" class="hover:text-blue-300">
+                Libros
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+</body>
+</html>
